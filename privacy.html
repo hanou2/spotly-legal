@@ -12,14 +12,25 @@
 </head>
 <body>
     <h1>Spotly - Privacy Policy</h1>
-    <p><strong>Last updated:</strong> April 6, 2026</p>
+    <p><strong>Last updated:</strong> August 12, 2026</p>
 
     <h2>1. Information We Collect</h2>
-    <p>When you use Spotly, we collect:</p>
+    <p>When you connect a TikTok account to Spotly, we receive the following data from TikTok,
+       and nothing else:</p>
     <ul>
-        <li><strong>TikTok OAuth tokens:</strong> Used to authenticate and publish content on your behalf. Stored locally and securely.</li>
-        <li><strong>Video files:</strong> Temporarily processed for upload to TikTok. Not stored after publishing.</li>
+        <li><strong>Account identifier (<code>open_id</code>)</strong> — via the <code>user.info.basic</code> scope.
+            Used to associate your authenticated session with the correct TikTok account.</li>
+        <li><strong>Display name and avatar URL</strong> — via the <code>user.info.profile</code> scope.
+            Shown inside Spotly so you can confirm which account is connected.</li>
+        <li><strong>Follower count and video count</strong> — via the <code>user.info.stats</code> scope.
+            Displayed to help you identify and manage multiple connected accounts.</li>
+        <li><strong>OAuth tokens</strong> (access token and refresh token) — issued by TikTok when you
+            authorize the app. Used to upload and publish content on your behalf.</li>
+        <li><strong>Video files</strong> — the videos you choose to publish. Temporarily processed for
+            upload to TikTok, and not stored after publishing.</li>
     </ul>
+    <p>We do not collect your email address, phone number, password, contacts, or any content from
+       your TikTok account other than the fields listed above.</p>
 
     <h2>2. How We Use Your Information</h2>
     <p>We use your information solely to:</p>
@@ -33,10 +44,20 @@
     <p>We do not sell, share, or disclose your personal information to third parties. Your data is only shared with TikTok as required to provide the publishing service.</p>
 
     <h2>4. Data Storage and Security</h2>
-    <p>OAuth tokens are stored locally on your device. We do not maintain external databases of user information. Video files are processed locally and uploaded directly to TikTok.</p>
+    <p>OAuth tokens and the profile fields listed in section 1 are stored in local files on the
+       machine running Spotly (one JSON file per connected account). They are never sent to any
+       third-party server. We do not maintain external databases of user information. Video files
+       are processed locally and uploaded directly to TikTok.</p>
 
     <h2>5. Data Retention</h2>
-    <p>OAuth tokens are retained until you revoke access or they expire. Video files are not retained after upload. You can revoke access at any time through your TikTok account settings.</p>
+    <p>OAuth tokens are retained until you revoke access or they expire. Video files are not
+       retained after upload — once TikTok confirms the upload, the file is only kept by TikTok.</p>
+    <p>You can revoke Spotly's access at any time from the TikTok app:
+       <strong>Profile &rarr; Settings and privacy &rarr; Security &amp; permissions &rarr;
+       Apps and services (connected apps)</strong>, then remove Spotly. Revoking access
+       immediately invalidates the stored tokens. To delete the locally stored data, delete the
+       corresponding account file in the application's <code>tokens/</code> directory, or contact
+       us at the address in section 9.</p>
 
     <h2>6. Your Rights</h2>
     <p>You have the right to:</p>
